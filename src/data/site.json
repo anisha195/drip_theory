@@ -17,6 +17,10 @@
       "href": "#playground"
     },
     {
+      "label": "3D Rack",
+      "href": "#rack"
+    },
+    {
       "label": "Editorial",
       "href": "#editorial"
     },
@@ -233,5 +237,23 @@
         }
       }
     ]
+  },
+  "rack": {
+    "eyebrow": "3D clothing rack",
+    "heading": "Take a closer look.",
+    "hint": "Click a garment to pull it off the rack. Drag to turn it, and scroll or pinch to zoom.",
+    "ids": [
+      "cloud-hoodie",
+      "oversized-tee",
+      "wide-flow-trousers",
+      "storm-jacket"
+    ],
+    "back": "Back to rack",
+    "addToBag": "Add to bag",
+    "inspect": "Inspect",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "colourLabel": "Colour",
+    "controlsHint": "Drag to turn. Scroll or pinch to zoom. Press Esc to return."
   }
 }

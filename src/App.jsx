@@ -102,7 +102,7 @@ export default function App() {
       <Navbar brandName={site.brand.name} links={site.nav} bag={bag} onRemove={removeFromBag} />
 
       <main id="main">
-        <Hero data={site.hero} theme={theme} products={products} />
+        <Hero data={site.hero} rack={site.rack} products={products} themes={themes} onAdd={handleAdd} />
         <Playground
           data={site.playground}
           products={products}

@@ -1,5 +1,5 @@
 // Placeholder vector garments. Set "image" in products.json to a transparent PNG/WebP path to replace them.
-const PATHS = {
+export const PATHS = {
   tee: 'M30 18 L70 18 Q72 28 84 30 L98 46 L86 60 L76 52 L76 112 L24 112 L24 52 L14 60 L2 46 L16 30 Q28 28 30 18 Z',
   hoodie: 'M32 22 Q50 -6 68 22 L86 30 L100 52 L88 64 L78 56 L78 114 L22 114 L22 56 L12 64 L0 52 L14 30 Z',
   shirt: 'M34 14 L66 14 L84 26 L98 50 L86 62 L76 54 L76 116 L24 116 L24 54 L14 62 L2 50 L16 26 Z',
