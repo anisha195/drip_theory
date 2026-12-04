@@ -1,0 +1,237 @@
+{
+  "brand": {
+    "name": "DRIP THEORY",
+    "url": "https://www.driptheory.example/",
+    "email": "hello@driptheory.example",
+    "currency": "INR"
+  },
+  "seo": {
+    "title": "Drip Theory | Gen Z Streetwear That Changes Colour",
+    "description": "Shop oversized t-shirts, hoodies, shirts, trousers, sweatshirts and jackets in colour themes that change with every piece you pick.",
+    "keywords": "gen z fashion, streetwear india, oversized t-shirts, hoodies, trousers, jackets, colour themes, youth fashion",
+    "ogImage": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=85"
+  },
+  "nav": [
+    {
+      "label": "Collections",
+      "href": "#playground"
+    },
+    {
+      "label": "Editorial",
+      "href": "#editorial"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "New season drop",
+    "headline": "NOT JUST CLOTHES. IT'S YOUR COLOUR.",
+    "supporting": "Your style. Your rules. Your colours. Explore pieces that move with your mood.",
+    "cta": "Explore Collection",
+    "floaterIds": [
+      "oversized-tee",
+      "cloud-hoodie",
+      "wide-flow-trousers",
+      "storm-jacket"
+    ],
+    "image": {
+      "src": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=85",
+      "alt": "Fashion editorial portrait"
+    }
+  },
+  "playground": {
+    "eyebrow": "Interactive playground",
+    "heading": "Pick a piece. Paint the world.",
+    "hint": "Drag, swipe or use the arrows to browse. Hover or tap a swatch to recolour the whole room."
+  },
+  "brandStory": {
+    "eyebrow": "About",
+    "heading": "WE DON'T FOLLOW THE MOOD. WE CREATE IT.",
+    "manifesto": [
+      "Drip Theory started with a simple idea: clothes should match how you feel, not how the algorithm wants you to look.",
+      "Every piece is cut to move with you, dyed in colours that refuse to be ignored, and designed to be mixed with whatever you already own.",
+      "No seasonal panic. No rules about what goes together. Just your colour, worn your way."
+    ],
+    "marquee": [
+      "NO RULES",
+      "YOUR COLOUR",
+      "DROP 01",
+      "STREET POETRY",
+      "MADE TO MOVE",
+      "WEAR THE MOOD"
+    ],
+    "stickers": [
+      "NO RULES",
+      "100% YOU",
+      "WEAR THE MOOD"
+    ],
+    "socials": [
+      {
+        "platform": "Instagram",
+        "handle": "@driptheory",
+        "url": "https://www.instagram.com/driptheory",
+        "caption": "Behind-the-scenes fits and drop previews."
+      },
+      {
+        "platform": "TikTok",
+        "handle": "@driptheory",
+        "url": "https://www.tiktok.com/@driptheory",
+        "caption": "Styling videos and colour-swap challenges."
+      },
+      {
+        "platform": "Pinterest",
+        "handle": "Drip Theory",
+        "url": "https://www.pinterest.com/driptheory",
+        "caption": "Moodboards for every colour theme."
+      }
+    ],
+    "lookbook": [
+      {
+        "src": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Fashion portrait in an editorial setting"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Lifestyle fashion portrait"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Clothing rack display"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Jacket product image"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Get first access to drops, colour releases and playground updates.",
+    "newsletterLabel": "Email address",
+    "newsletterPlaceholder": "you@example.com",
+    "newsletterButton": "Subscribe",
+    "newsletterSuccess": "You're in. Watch your inbox for the next drop.",
+    "newsletterError": "Please enter a valid email address.",
+    "contact": {
+      "email": "hello@driptheory.example",
+      "phone": "+91 00000 00000",
+      "note": "Online only. Shipping across India."
+    },
+    "legal": "© 2026 Drip Theory. All rights reserved.",
+    "image": {
+      "src": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85",
+      "alt": ""
+    }
+  },
+  "themes": {
+    "pink": {
+      "name": "Mocha",
+      "bg": "#f3e6d3",
+      "fg": "#3b2415",
+      "accent": "#7c4a2d",
+      "deco1": "#faf3e8",
+      "deco2": "#c8a27a"
+    },
+    "blue": {
+      "name": "Cobalt",
+      "bg": "#cfe6ff",
+      "fg": "#0b1f4d",
+      "accent": "#1d4ed8",
+      "deco1": "#e3d9ff",
+      "deco2": "#bfe9ff"
+    },
+    "green": {
+      "name": "Olive",
+      "bg": "#dfe9d3",
+      "fg": "#14351f",
+      "accent": "#6b7f1f",
+      "deco1": "#d4f5e4",
+      "deco2": "#eef9d8"
+    },
+    "orange": {
+      "name": "Burnt Orange",
+      "bg": "#ffd9b8",
+      "fg": "#4a2410",
+      "accent": "#c2410c",
+      "deco1": "#fff1e0",
+      "deco2": "#c26a4b"
+    }
+  },
+  "drops": {
+    "eyebrow": "Upcoming drops",
+    "heading": "Mark your calendar.",
+    "dataUrl": "/data/drops.json",
+    "loading": "Loading drops...",
+    "errorTitle": "We could not load the drop schedule.",
+    "retry": "Try again",
+    "empty": "No drops scheduled right now. Check back soon.",
+    "statusLabels": {
+      "upcoming": "Coming soon",
+      "live": "Live now",
+      "soldout": "Sold out"
+    }
+  },
+  "editorial": {
+    "eyebrow": "Editorial",
+    "heading": "A LITTLE BIT OF EVERYTHING. A LOT OF YOU.",
+    "collections": [
+      {
+        "title": "Everyday Essentials",
+        "description": "Pieces you reach for on repeat. Easy cuts, honest fabrics.",
+        "productIds": [
+          "oversized-tee",
+          "crew-sweatshirt"
+        ],
+        "layout": "md:col-span-7",
+        "image": {
+          "src": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85",
+          "alt": "Clothing and accessories arrangement"
+        }
+      },
+      {
+        "title": "Street Stories",
+        "description": "Layers built for walking the city and making it yours.",
+        "productIds": [
+          "cloud-hoodie",
+          "storm-jacket"
+        ],
+        "layout": "md:col-span-5 md:mt-40",
+        "image": {
+          "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85",
+          "alt": "Street-style fashion photograph"
+        }
+      },
+      {
+        "title": "Weekend Fits",
+        "description": "Slow mornings, long plans, and clothes that keep up.",
+        "productIds": [
+          "drift-shirt",
+          "wide-flow-trousers"
+        ],
+        "layout": "md:col-span-5 md:col-start-2 md:mt-10",
+        "image": {
+          "src": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85",
+          "alt": "Fashion shopping lifestyle scene"
+        }
+      },
+      {
+        "title": "Statement Pieces",
+        "description": "The ones people ask about. Bold colour, zero apologies.",
+        "productIds": [
+          "storm-jacket",
+          "oversized-tee"
+        ],
+        "layout": "md:col-span-6 md:col-start-7 md:mt-32",
+        "image": {
+          "src": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85",
+          "alt": "Model in contemporary fashion styling"
+        }
+      }
+    ]
+  }
+}

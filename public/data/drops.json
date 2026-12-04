@@ -1,0 +1,29 @@
+[
+  {
+    "id": "drop-01",
+    "name": "Storm Jacket: Rose Edition",
+    "productId": "storm-jacket",
+    "dropsAt": "2027-01-15T10:00:00+05:30",
+    "status": "upcoming",
+    "stock": 40,
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85"
+  },
+  {
+    "id": "drop-02",
+    "name": "Cloud Hoodie: Cobalt Run",
+    "productId": "cloud-hoodie",
+    "dropsAt": "2026-12-20T18:00:00+05:30",
+    "status": "upcoming",
+    "stock": 75,
+    "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=85"
+  },
+  {
+    "id": "drop-03",
+    "name": "Drift Shirt: Olive Weekend",
+    "productId": "drift-shirt",
+    "dropsAt": "2026-11-28T12:00:00+05:30",
+    "status": "soldout",
+    "stock": 0,
+    "image": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1200&q=85"
+  }
+]

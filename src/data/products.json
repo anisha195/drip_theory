@@ -1,0 +1,164 @@
+[
+  {
+    "id": "oversized-tee",
+    "name": "Oversized Tee",
+    "category": "T-Shirts",
+    "shape": "tee",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=85",
+    "price": 1499,
+    "description": "Boxy, heavyweight cotton with dropped shoulders for an easy, oversized fit.",
+    "float": {
+      "duration": 5.2,
+      "distance": 14
+    },
+    "colors": [
+      {
+        "theme": "pink"
+      },
+      {
+        "theme": "blue"
+      },
+      {
+        "theme": "green"
+      },
+      {
+        "theme": "orange"
+      }
+    ]
+  },
+  {
+    "id": "cloud-hoodie",
+    "name": "Cloud Hoodie",
+    "category": "Hoodies",
+    "shape": "hoodie",
+    "image": "https://images.rawpixel.com/image_png_social_square/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTExL3Jhd3BpeGVsb2ZmaWNlNl9ncmF5X2hvb2RpZV9hX2Zyb250X3ZpZXdfcHJvZHVjdF9waG90b19tb2NrdXBfbV9kMTU5Nzg2Yi04NDMzLTQzNzUtYjUwMi1jZGZiN2FiOWRkMDAucG5n.png",
+    "price": 2499,
+    "description": "Fleece-lined hood and kangaroo pocket. Soft enough to live in.",
+    "float": {
+      "duration": 6.1,
+      "distance": 18
+    },
+    "colors": [
+      {
+        "theme": "pink"
+      },
+      {
+        "theme": "blue"
+      },
+      {
+        "theme": "green"
+      },
+      {
+        "theme": "orange"
+      }
+    ]
+  },
+  {
+    "id": "drift-shirt",
+    "name": "Drift Shirt",
+    "category": "Shirts",
+    "shape": "shirt",
+    "image": "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1200&q=85",
+    "price": 1899,
+    "description": "Relaxed camp-collar shirt in a breathable weave.",
+    "float": {
+      "duration": 4.6,
+      "distance": 12
+    },
+    "colors": [
+      {
+        "theme": "pink"
+      },
+      {
+        "theme": "blue"
+      },
+      {
+        "theme": "green"
+      },
+      {
+        "theme": "orange"
+      }
+    ]
+  },
+  {
+    "id": "wide-flow-trousers",
+    "name": "Wide Flow Trousers",
+    "category": "Trousers",
+    "shape": "trouser",
+    "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1200&q=85",
+    "price": 2199,
+    "description": "High-rise wide-leg trousers with a fluid drape.",
+    "float": {
+      "duration": 5.8,
+      "distance": 16
+    },
+    "colors": [
+      {
+        "theme": "pink"
+      },
+      {
+        "theme": "blue"
+      },
+      {
+        "theme": "green"
+      },
+      {
+        "theme": "orange"
+      }
+    ]
+  },
+  {
+    "id": "crew-sweatshirt",
+    "name": "Crew Sweatshirt",
+    "category": "Sweatshirts",
+    "shape": "sweatshirt",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1200&q=85",
+    "price": 1699,
+    "description": "Brushed-back crewneck with ribbed cuffs and a cropped fit.",
+    "float": {
+      "duration": 4.9,
+      "distance": 13
+    },
+    "colors": [
+      {
+        "theme": "pink"
+      },
+      {
+        "theme": "blue"
+      },
+      {
+        "theme": "green"
+      },
+      {
+        "theme": "orange"
+      }
+    ]
+  },
+  {
+    "id": "storm-jacket",
+    "name": "Storm Jacket",
+    "category": "Jackets",
+    "shape": "jacket",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1200&q=85",
+    "price": 3299,
+    "description": "Lightweight zip jacket with a water-resistant shell.",
+    "float": {
+      "duration": 6.4,
+      "distance": 15
+    },
+    "colors": [
+      {
+        "theme": "pink"
+      },
+      {
+        "theme": "blue"
+      },
+      {
+        "theme": "green"
+      },
+      {
+        "theme": "orange"
+      }
+    ]
+  }
+]
