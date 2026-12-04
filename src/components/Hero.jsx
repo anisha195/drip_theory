@@ -1,54 +1,68 @@
-import { useEffect } from 'react';
-import { motion, useMotionValue, useSpring, useTransform, useReducedMotion } from 'motion/react';
+import {
+  motion,
+  useMotionValue,
+  useSpring,
+  useTransform,
+  useReducedMotion,
+  useScroll,
+  useVelocity,
+} from 'motion/react';
 import { ArrowDown } from 'lucide-react';
 import Garment from './Garment.jsx';
 import Magnetic from './Magnetic.jsx';
 
-const SLOTS = [
-  'top-[14%] left-[4%] w-44 -rotate-12',
-  'top-[20%] right-[5%] w-52 rotate-12',
-  'bottom-[10%] left-[14%] w-40 rotate-6',
-  'bottom-[12%] right-[12%] w-48 -rotate-6',
-];
+// Straight rope across the top of the hero
+const ROPE_D = 'M0 20 L1000 20';
 
-function FloatingGarment({ product, color, slot, depth, mx, my, delay, reduce }) {
-  const x = useSpring(useTransform(mx, [-0.5, 0.5], [-40 * depth, 40 * depth]), { stiffness: 60, damping: 18 });
-  const y = useSpring(useTransform(my, [-0.5, 0.5], [-30 * depth, 30 * depth]), { stiffness: 60, damping: 18 });
-  const dur = product.float?.duration ?? 5;
-  const dist = product.float?.distance ?? 14;
+function HangingTee({ product, color, index, count, sway }) {
+  const t = (index + 0.5) / count;
+  const dir = index % 2 ? 1 : -1;
+  // Each tee swings a little differently
+  const rotate = useTransform(sway, (v) => v * dir * (0.7 + (index % 3) * 0.2));
 
   return (
-    <motion.div
-      style={{ x, y }}
-      className={`absolute ${slot}`}
-      initial={{ opacity: 0, scale: 0.8 }}
-      animate={{ opacity: 1, scale: 1 }}
-      transition={{ duration: 1, delay: 0.6 + delay }}
-    >
-      <motion.div animate={reduce ? {} : { y: [0, -dist, 0] }} transition={{ duration: dur, repeat: Infinity, ease: 'easeInOut', delay }}>
-        <Garment shape={product.shape} src={product.image} color={color} className="h-auto w-full drop-shadow-[0_25px_30px_rgba(0,0,0,0.25)]" />
+    <div className="absolute -translate-x-1/2" style={{ left: `${t * 100}%`, top: '20px' }}>
+      <motion.div style={{ rotate, transformOrigin: '50% 0%' }} className="flex w-24 flex-col items-center lg:w-32">
+        <span className="h-2.5 w-2.5 rounded-full bg-fg" aria-hidden="true" />
+        <Garment shape={product.shape} src={product.image} color={color} className="mt-1 h-auto w-full drop-shadow-xl" />
       </motion.div>
-    </motion.div>
+    </div>
+  );
+}
+
+function ClothesLine({ ids, products, theme, reduce }) {
+  const { scrollY } = useScroll();
+  const velocity = useVelocity(scrollY);
+  // Scroll speed becomes a small sway angle; the spring settles back upright
+  const target = useTransform(velocity, [-2000, 0, 2000], [-8, 0, 8]);
+  const spring = useSpring(target, { stiffness: 120, damping: 7, mass: 0.6 });
+  const still = useMotionValue(0);
+  const sway = reduce ? still : spring;
+
+  const items = ids.map((id) => products.find((p) => p.id === id)).filter(Boolean);
+  const colours = [theme.accent, theme.deco2, theme.fg];
+
+  return (
+    <div className="pointer-events-none absolute inset-x-0 top-24 hidden h-[300px] md:block" aria-hidden="true">
+      <svg viewBox="0 0 1000 120" preserveAspectRatio="none" className="absolute inset-x-0 top-0 h-[120px] w-full overflow-visible">
+        <path d={ROPE_D} fill="none" stroke={theme.fg} strokeWidth="2" vectorEffect="non-scaling-stroke" />
+      </svg>
+      {items.map((product, i) => (
+        <HangingTee
+          key={`${product.id}-${i}`}
+          product={product}
+          color={colours[i % colours.length]}
+          index={i}
+          count={items.length}
+          sway={sway}
+        />
+      ))}
+    </div>
   );
 }
 
 export default function Hero({ data, theme, products }) {
   const reduce = useReducedMotion();
-  const mx = useMotionValue(0);
-  const my = useMotionValue(0);
-
-  useEffect(() => {
-    if (reduce) return;
-    const move = (e) => {
-      mx.set(e.clientX / window.innerWidth - 0.5);
-      my.set(e.clientY / window.innerHeight - 0.5);
-    };
-    window.addEventListener('pointermove', move);
-    return () => window.removeEventListener('pointermove', move);
-  }, [reduce, mx, my]);
-
-  const imgY = useTransform(my, [-0.5, 0.5], [-18, 18]);
-  const floaters = data.floaterIds.map((id) => products.find((p) => p.id === id)).filter(Boolean);
   const words = data.headline.split(' ');
 
   return (
@@ -67,6 +81,8 @@ export default function Hero({ data, theme, products }) {
         animate={reduce ? {} : { rotate: [0, -60, 0], x: [0, -40, 0] }}
         transition={{ duration: 22, repeat: Infinity, ease: 'easeInOut' }}
       />
+
+      <ClothesLine ids={data.hangingIds ?? []} products={products} theme={theme} reduce={reduce} />
 
       <div className="relative mx-auto flex max-w-7xl flex-col px-6">
         <p className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-fg/20 px-4 py-1 text-xs font-semibold uppercase tracking-[0.25em]">
@@ -103,40 +119,6 @@ export default function Hero({ data, theme, products }) {
             </a>
           </Magnetic>
         </div>
-      </div>
-
-      {data.image && (
-        <motion.div
-          initial={{ opacity: 0, scale: 1.05 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1.4, ease: [0.2, 0.8, 0.2, 1] }}
-          className="absolute bottom-10 right-[6%] hidden h-[46vh] w-[30%] overflow-hidden rounded-[3rem] md:block"
-        >
-          <motion.img
-            src={data.image.src}
-            alt={data.image.alt}
-            fetchPriority="high"
-            referrerPolicy="no-referrer"
-            style={{ y: imgY }}
-            className="h-[120%] w-full object-cover"
-          />
-        </motion.div>
-      )}
-
-      <div className="pointer-events-none absolute inset-0 hidden sm:block" aria-hidden="true">
-        {floaters.map((product, i) => (
-          <FloatingGarment
-            key={product.id}
-            product={product}
-            color={theme.accent}
-            slot={SLOTS[i]}
-            depth={i % 2 ? 0.6 : 1}
-            mx={mx}
-            my={my}
-            delay={i * 0.4}
-            reduce={reduce}
-          />
-        ))}
       </div>
     </section>
   );
